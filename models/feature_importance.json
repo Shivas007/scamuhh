@@ -1,0 +1,82 @@
+[
+  {
+    "feature":"call",
+    "importance":0.098882479
+  },
+  {
+    "feature":"contact",
+    "importance":0.0675734936
+  },
+  {
+    "feature":"visit",
+    "importance":0.0546638089
+  },
+  {
+    "feature":"check",
+    "importance":0.0466942629
+  },
+  {
+    "feature":"out https",
+    "importance":0.0461990142
+  },
+  {
+    "feature":"money",
+    "importance":0.0346249735
+  },
+  {
+    "feature":"out",
+    "importance":0.0297240271
+  },
+  {
+    "feature":"claim",
+    "importance":0.0282581787
+  },
+  {
+    "feature":"check out",
+    "importance":0.027509277
+  },
+  {
+    "feature":"www",
+    "importance":0.0265330127
+  },
+  {
+    "feature":"com",
+    "importance":0.0263295213
+  },
+  {
+    "feature":"http",
+    "importance":0.0255287076
+  },
+  {
+    "feature":"verify",
+    "importance":0.0248458208
+  },
+  {
+    "feature":"visit http",
+    "importance":0.0247467887
+  },
+  {
+    "feature":"visit https",
+    "importance":0.0217948949
+  },
+  {
+    "feature":"contact 91",
+    "importance":0.0196758071
+  },
+  {
+    "feature":"https",
+    "importance":0.0164343048
+  },
+  {
+    "feature":"immediately",
+    "importance":0.0144354892
+  },
+  {
+    "feature":"scheduled",
+    "importance":0.0132149049
+  },
+  {
+    "feature":"account",
+    "importance":0.0127509868
+  }
+]

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scam Dashboard</title>
+</head>
+<body>
+    <h1>Statistics Dashboard</h1>
+    <p>Scam Percentage: {{scam_percent}}%</p>
+
+    <h2>Top Scam Keywords</h2>
+    <ul>
+    {% for k,v in scam_keywords.items() %}
+        <li>{{k}}: {{v}}</li>
+    {% endfor %}
+    </ul>
+
+    <h2>Top Scam Domains</h2>
+    <ul>
+    {% for k,v in scam_domains.items() %}
+        <li>{{k}}: {{v}}</li>
+    {% endfor %}
+    </ul>
+
+    <a href="/">Back to Home</a>
+</body>
+</html>

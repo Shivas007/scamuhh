@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scam Detection</title>
+</head>
+<body>
+    <h1>Scam Detection System</h1>
+    <form method="post" action="/detect_sms">
+        <label>SMS:</label><br>
+        <input type="text" name="sms" style="width:300px;">
+        <button type="submit">Check SMS</button>
+    </form>
+    {% if sms_result %}<p><b>SMS Result:</b> {{sms_result}} ({{sms_reason}})</p>{% endif %}
+
+    <form method="post" action="/detect_phone">
+        <label>Phone Number:</label><br>
+        <input type="text" name="phone">
+        <button type="submit">Check Phone</button>
+    </form>
+    {% if phone_result %}<p><b>Phone Result:</b> {{phone_result}} ({{phone_reason}})</p>{% endif %}
+
+    <form method="post" action="/detect_url">
+        <label>URL:</label><br>
+        <input type="text" name="url" style="width:300px;">
+        <button type="submit">Check URL</button>
+    </form>
+    {% if url_result %}<p><b>URL Result:</b> {{url_result}} ({{url_reason}})</p>{% endif %}
+
+    <hr>
+    <a href="/dashboard">Go to Dashboard</a>
+</body>
+</html>

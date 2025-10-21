@@ -1,0 +1,55 @@
+{
+  "explanation": "Top features influencing scam detection",
+  "top_scam_indicators": [
+    {
+      "feature": "call",
+      "importance": 0.098882479
+    },
+    {
+      "feature": "contact",
+      "importance": 0.0675734936
+    },
+    {
+      "feature": "visit",
+      "importance": 0.0546638089
+    },
+    {
+      "feature": "check",
+      "importance": 0.0466942629
+    },
+    {
+      "feature": "out https",
+      "importance": 0.0461990142
+    },
+    {
+      "feature": "money",
+      "importance": 0.0346249735
+    },
+    {
+      "feature": "out",
+      "importance": 0.0297240271
+    },
+    {
+      "feature": "claim",
+      "importance": 0.0282581787
+    },
+    {
+      "feature": "check out",
+      "importance": 0.027509277
+    },
+    {
+      "feature": "www",
+      "importance": 0.0265330127
+    }
+  ],
+  "interpretation": {
+    "how_it_works": "The model analyzes text patterns, keywords, and URL structures to identify scams",
+    "key_signals": [
+      "Urgent action requests (e.g., 'act now', 'immediately')",
+      "Prize/lottery mentions",
+      "Suspicious domain patterns",
+      "Money transfer requests",
+      "Account verification requests"
+    ]
+  }
+}

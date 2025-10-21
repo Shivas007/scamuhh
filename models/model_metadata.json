@@ -1,0 +1,10 @@
+{
+  "model_type": "RandomForestClassifier",
+  "accuracy": 1.0,
+  "n_samples_train": 1600,
+  "n_samples_test": 400,
+  "n_features": 500,
+  "n_estimators": 50,
+  "max_depth": 10,
+  "training_date": "2025-10-21T07:04:51.917960"
+}

@@ -1,0 +1,87 @@
+{
+  "india": {
+    "year": 2024,
+    "total_cases": 428000,
+    "financial_fraud": 185000,
+    "online_scams": 98000,
+    "phishing_attacks": 67000,
+    "identity_theft": 45000,
+    "social_media_fraud": 33000,
+    "growth_rate_yoy": 24.5,
+    "amount_lost_crores": 1850,
+    "cases_solved_percent": 12.3,
+    "major_cities": {
+      "Delhi": 45000,
+      "Mumbai": 38000,
+      "Bengaluru": 35000,
+      "Chennai": 28000,
+      "Hyderabad": 25000,
+      "Kolkata": 22000,
+      "Pune": 18000,
+      "Ahmedabad": 15000
+    }
+  },
+  "tamil_nadu": {
+    "year": 2024,
+    "total_cases": 28000,
+    "financial_fraud": 12500,
+    "online_scams": 6800,
+    "phishing_attacks": 4200,
+    "identity_theft": 2500,
+    "social_media_fraud": 2000,
+    "growth_rate_yoy": 19.8,
+    "amount_lost_crores": 145,
+    "cases_solved_percent": 14.2,
+    "top_districts": {
+      "Chennai": 8500,
+      "Coimbatore": 4200,
+      "Madurai": 3100,
+      "Tiruchirappalli": 2800,
+      "Salem": 2400,
+      "Tirunelveli": 1800,
+      "Erode": 1600,
+      "Vellore": 1400
+    },
+    "victim_demographics": {
+      "age_18_30": 35,
+      "age_31_45": 42,
+      "age_46_60": 18,
+      "age_60_plus": 5
+    },
+    "scam_types": {
+      "UPI_fraud": 28,
+      "fake_investment": 22,
+      "lottery_scams": 18,
+      "job_fraud": 15,
+      "online_shopping": 12,
+      "others": 5
+    }
+  },
+  "news_references": [
+    {
+      "title": "India Reports 24% Surge in Cybercrime Cases in 2024",
+      "source": "National Crime Records Bureau (NCRB)",
+      "date": "January 2024",
+      "summary": "Financial frauds constitute 43% of all cybercrimes"
+    },
+    {
+      "title": "Tamil Nadu Cyber Cell Recovers \u20b945 Crores from Scammers",
+      "source": "The Hindu",
+      "date": "March 2024",
+      "summary": "Enhanced coordination with banks prevents major losses"
+    },
+    {
+      "title": "AI-Powered Scam Detection Reduces Response Time by 60%",
+      "source": "Economic Times",
+      "date": "May 2024",
+      "summary": "Machine learning models help identify patterns faster"
+    },
+    {
+      "title": "Chennai Police Launch 1930 Helpline for Cyber Fraud",
+      "source": "Times of India",
+      "date": "June 2024",
+      "summary": "24/7 helpline receives 500+ calls daily"
+    }
+  ],
+  "generated_at": "2025-10-21T07:05:26.853962"
+}

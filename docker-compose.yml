@@ -1,0 +1,73 @@
+version: '3.8'
+
+services:
+  # MongoDB Service
+  mongodb:
+    image: mongo:7-jammy
+    container_name: scamguard-mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_DATABASE: scamguard_db
+    volumes:
+      - mongodb_data:/data/db
+    ports:
+      - "27017:27017"
+    networks:
+      - scamguard-network
+    # Resource limits for free tier
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 512M
+        reservations:
+          cpus: '0.25'
+          memory: 256M
+
+  # Main Application (Backend + Frontend)
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: scamguard-app
+    restart: unless-stopped
+    ports:
+      - "3000:3000"  # Frontend
+      - "8001:8001"  # Backend API
+    environment:
+      - MONGO_URL=mongodb://mongodb:27017
+      - DB_NAME=scamguard_db
+      - CORS_ORIGINS=*
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./models:/app/models
+      - ./reports:/app/reports
+      - ./data:/app/data
+      - ./logs:/app/logs
+    depends_on:
+      - mongodb
+    networks:
+      - scamguard-network
+    # Resource limits for free tier
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 1536M
+        reservations:
+          cpus: '0.5'
+          memory: 768M
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+volumes:
+  mongodb_data:
+    driver: local
+
+networks:
+  scamguard-network:
+    driver: bridge
